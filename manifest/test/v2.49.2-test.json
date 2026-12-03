@@ -1,0 +1,60 @@
+{
+  "version": "v2.49.2-test",
+  "publishedAt": "2026-12-03T20:26:50Z",
+  "builds": [
+    {
+      "app": "desktop",
+      "platform": "windows",
+      "version": "v2.49.2-test",
+      "filename": "AnimalDetectorTest-Setup-v2.49.2-test.exe",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/AnimalDetectorTest-Setup-v2.49.2-test.exe",
+      "sizeBytes": 445048304,
+      "sha256": "2d72a2ecb165c2632214a1f41b49543558a03a342114b946d6be993cf67c0ba2"
+    },
+    {
+      "app": "desktop",
+      "platform": "windows",
+      "version": "v2.49.2-test",
+      "filename": "AnimalDetectorTest-portable-windows-x64-v2.49.2-test.zip",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/AnimalDetectorTest-portable-windows-x64-v2.49.2-test.zip",
+      "sizeBytes": 537066470,
+      "sha256": "1092b277eca22cdae0dbcd18b263eecbb7e4380413b0fd44852d5b6d44fc12a9"
+    },
+    {
+      "app": "desktop",
+      "platform": "macos",
+      "version": "v2.49.2-test",
+      "filename": "AnimalDetector-gui-macos-arm64-v2.49.2-test.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/AnimalDetector-gui-macos-arm64-v2.49.2-test.tar.gz",
+      "sizeBytes": 396017133,
+      "sha256": "a0860640d9765365fc13cf31af9c0ccb8d851d628cfa6d70ec15fbafdf0b0fd1"
+    },
+    {
+      "app": "cli",
+      "platform": "windows",
+      "version": "v2.49.2-test",
+      "filename": "animal-detector-cli-windows-x64-v2.49.2-test.zip",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/animal-detector-cli-windows-x64-v2.49.2-test.zip",
+      "sizeBytes": 337670408,
+      "sha256": "4693a887a0b27df93ae997667b6d93cf15a59c8c9b9a4fc35aa465db7a0a94b7"
+    },
+    {
+      "app": "cli",
+      "platform": "macos",
+      "version": "v2.49.2-test",
+      "filename": "animal-detector-cli-macos-arm64-v2.49.2-test.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/animal-detector-cli-macos-arm64-v2.49.2-test.tar.gz",
+      "sizeBytes": 315265234,
+      "sha256": "3ca2789111e468a02b3e0d87dbbcdea478f3bb1e455a16f3524d09716eb6c81c"
+    },
+    {
+      "app": "cli",
+      "platform": "linux",
+      "version": "v2.49.2-test",
+      "filename": "animal-detector-cli-linux-x64-v2.49.2-test.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/animal-detector-cli-linux-x64-v2.49.2-test.tar.gz",
+      "sizeBytes": 529495114,
+      "sha256": "2bc601a25a377534a842bff3f86fe19db5aa44ff856e35ecaff3eab78b628cd6"
+    }
+  ]
+}
