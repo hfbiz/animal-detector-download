@@ -1,60 +1,60 @@
 {
-  "version": "v2.49.2-test",
-  "publishedAt": "2026-12-03T20:26:50Z",
+  "version": "v2.49.3-test",
+  "publishedAt": "2026-12-04T13:09:01Z",
   "builds": [
     {
       "app": "desktop",
       "platform": "windows",
-      "version": "v2.49.2-test",
-      "filename": "AnimalDetectorTest-Setup-v2.49.2-test.exe",
-      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/AnimalDetectorTest-Setup-v2.49.2-test.exe",
-      "sizeBytes": 445048304,
-      "sha256": "2d72a2ecb165c2632214a1f41b49543558a03a342114b946d6be993cf67c0ba2"
+      "version": "v2.49.3-test",
+      "filename": "AnimalDetectorTest-Setup-v2.49.3-test.exe",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/AnimalDetectorTest-Setup-v2.49.3-test.exe",
+      "sizeBytes": 445044104,
+      "sha256": "c4ec092665e784f6552c5ce4b727b6ad59de2ee754cddf97c2a998a8e6755576"
     },
     {
       "app": "desktop",
       "platform": "windows",
-      "version": "v2.49.2-test",
-      "filename": "AnimalDetectorTest-portable-windows-x64-v2.49.2-test.zip",
-      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/AnimalDetectorTest-portable-windows-x64-v2.49.2-test.zip",
-      "sizeBytes": 537066470,
-      "sha256": "1092b277eca22cdae0dbcd18b263eecbb7e4380413b0fd44852d5b6d44fc12a9"
+      "version": "v2.49.3-test",
+      "filename": "AnimalDetectorTest-portable-windows-x64-v2.49.3-test.zip",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/AnimalDetectorTest-portable-windows-x64-v2.49.3-test.zip",
+      "sizeBytes": 537066530,
+      "sha256": "879a078fbfdc3e11ccfc5c44ea6d1fce6753968070e53801ab06275c0c706308"
     },
     {
       "app": "desktop",
       "platform": "macos",
-      "version": "v2.49.2-test",
-      "filename": "AnimalDetector-gui-macos-arm64-v2.49.2-test.tar.gz",
-      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/AnimalDetector-gui-macos-arm64-v2.49.2-test.tar.gz",
-      "sizeBytes": 396017133,
-      "sha256": "a0860640d9765365fc13cf31af9c0ccb8d851d628cfa6d70ec15fbafdf0b0fd1"
+      "version": "v2.49.3-test",
+      "filename": "AnimalDetector-gui-macos-arm64-v2.49.3-test.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/AnimalDetector-gui-macos-arm64-v2.49.3-test.tar.gz",
+      "sizeBytes": 396017380,
+      "sha256": "da6395117145f0c1d0d389e03c99704901e0fbc5fcc367d0b0911e9de158a02c"
     },
     {
       "app": "cli",
       "platform": "windows",
-      "version": "v2.49.2-test",
-      "filename": "animal-detector-cli-windows-x64-v2.49.2-test.zip",
-      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/animal-detector-cli-windows-x64-v2.49.2-test.zip",
+      "version": "v2.49.3-test",
+      "filename": "animal-detector-cli-windows-x64-v2.49.3-test.zip",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/animal-detector-cli-windows-x64-v2.49.3-test.zip",
       "sizeBytes": 337670408,
-      "sha256": "4693a887a0b27df93ae997667b6d93cf15a59c8c9b9a4fc35aa465db7a0a94b7"
+      "sha256": "2abbe11f5b72cad9a685fd724a71590a1b3a632c3dd262488d252c164fe384d6"
     },
     {
       "app": "cli",
       "platform": "macos",
-      "version": "v2.49.2-test",
-      "filename": "animal-detector-cli-macos-arm64-v2.49.2-test.tar.gz",
-      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/animal-detector-cli-macos-arm64-v2.49.2-test.tar.gz",
-      "sizeBytes": 315265234,
-      "sha256": "3ca2789111e468a02b3e0d87dbbcdea478f3bb1e455a16f3524d09716eb6c81c"
+      "version": "v2.49.3-test",
+      "filename": "animal-detector-cli-macos-arm64-v2.49.3-test.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/animal-detector-cli-macos-arm64-v2.49.3-test.tar.gz",
+      "sizeBytes": 315265201,
+      "sha256": "9b1d5a048d1a5d7d549b0edef4bed04c10d7e398480017488cfd009d2a2e5259"
     },
     {
       "app": "cli",
       "platform": "linux",
-      "version": "v2.49.2-test",
-      "filename": "animal-detector-cli-linux-x64-v2.49.2-test.tar.gz",
-      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.2-test/animal-detector-cli-linux-x64-v2.49.2-test.tar.gz",
-      "sizeBytes": 529495114,
-      "sha256": "2bc601a25a377534a842bff3f86fe19db5aa44ff856e35ecaff3eab78b628cd6"
+      "version": "v2.49.3-test",
+      "filename": "animal-detector-cli-linux-x64-v2.49.3-test.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/animal-detector-cli-linux-x64-v2.49.3-test.tar.gz",
+      "sizeBytes": 529496001,
+      "sha256": "bd17e40f4f1cbb44651ae3392194bb11bdf5c54143006fc217bf719f1f6dbc16"
     }
   ]
 }
