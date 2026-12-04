@@ -1,0 +1,60 @@
+{
+  "version": "v2.50.0",
+  "publishedAt": "2026-12-04T13:49:02Z",
+  "builds": [
+    {
+      "app": "desktop",
+      "platform": "windows",
+      "version": "v2.50.0",
+      "filename": "AnimalDetector-Setup-v2.50.0.exe",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/AnimalDetector-Setup-v2.50.0.exe",
+      "sizeBytes": 445056368,
+      "sha256": "4a9bc6bb5f6476136cec718067492e1a7ffa5426f9c83b45abe29ba7f7d6657b"
+    },
+    {
+      "app": "desktop",
+      "platform": "windows",
+      "version": "v2.50.0",
+      "filename": "AnimalDetector-portable-windows-x64-v2.50.0.zip",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/AnimalDetector-portable-windows-x64-v2.50.0.zip",
+      "sizeBytes": 537066829,
+      "sha256": "3aea821bf41dea3563c426e4922ef015ebb88aafd077f311f012519e533cb663"
+    },
+    {
+      "app": "desktop",
+      "platform": "macos",
+      "version": "v2.50.0",
+      "filename": "AnimalDetector-gui-macos-arm64-v2.50.0.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/AnimalDetector-gui-macos-arm64-v2.50.0.tar.gz",
+      "sizeBytes": 396017077,
+      "sha256": "13fe25a2d594963e59cf33d9852a64242809f576c2a6fa49cef9652944c19cd9"
+    },
+    {
+      "app": "cli",
+      "platform": "windows",
+      "version": "v2.50.0",
+      "filename": "animal-detector-cli-windows-x64-v2.50.0.zip",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/animal-detector-cli-windows-x64-v2.50.0.zip",
+      "sizeBytes": 337670395,
+      "sha256": "dd81fc68a180bff66eba57b07726bc5d17323506e2ed78fa28c46a825dd94df1"
+    },
+    {
+      "app": "cli",
+      "platform": "macos",
+      "version": "v2.50.0",
+      "filename": "animal-detector-cli-macos-arm64-v2.50.0.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/animal-detector-cli-macos-arm64-v2.50.0.tar.gz",
+      "sizeBytes": 315265248,
+      "sha256": "ed453b99a18958a1e847e11ddd67d5de20a307201b0ea276f23aaec791805d08"
+    },
+    {
+      "app": "cli",
+      "platform": "linux",
+      "version": "v2.50.0",
+      "filename": "animal-detector-cli-linux-x64-v2.50.0.tar.gz",
+      "url": "https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/animal-detector-cli-linux-x64-v2.50.0.tar.gz",
+      "sizeBytes": 529496445,
+      "sha256": "40d521f1671bb1497a13b07036bc90f0ad413e2d81130fa096d742f620512764"
+    }
+  ]
+}

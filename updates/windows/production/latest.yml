@@ -1,8 +1,8 @@
-version: 2.48.2
+version: 2.50.0
 files:
-  - url: https://github.com/hfbiz/animal-detector-download/releases/download/v2.48.2/AnimalDetector-Setup-v2.48.2.exe
-    sha512: IS0pBFyniJFiJQvzf2YRieofvN7TOpC5I99Yk4g80zgHDn736M7ojhjqf18H19gTkcg2QeZAxc29I3hKnf+SCQ==
-    size: 444951992
-path: AnimalDetector-Setup-v2.48.2.exe
-sha512: IS0pBFyniJFiJQvzf2YRieofvN7TOpC5I99Yk4g80zgHDn736M7ojhjqf18H19gTkcg2QeZAxc29I3hKnf+SCQ==
-releaseDate: '2026-11-29T21:53:10.215Z'
+  - url: https://github.com/hfbiz/animal-detector-download/releases/download/v2.50.0/AnimalDetector-Setup-v2.50.0.exe
+    sha512: WxTl/Cmnkq9lO7euuPkQGkHpS23ZxUQCVd8Mb1woQfN3wSSLrHHg2mFSHypFr1d2XLMhRDvAcx5c3ArlCN1CUA==
+    size: 445056368
+path: AnimalDetector-Setup-v2.50.0.exe
+sha512: WxTl/Cmnkq9lO7euuPkQGkHpS23ZxUQCVd8Mb1woQfN3wSSLrHHg2mFSHypFr1d2XLMhRDvAcx5c3ArlCN1CUA==
+releaseDate: '2026-12-04T13:43:54.382Z'
