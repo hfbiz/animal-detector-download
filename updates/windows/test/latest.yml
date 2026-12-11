@@ -1,8 +1,8 @@
-version: 2.49.3-test
+version: 2.51.1-test
 files:
-  - url: https://github.com/hfbiz/animal-detector-download/releases/download/v2.49.3-test/AnimalDetectorTest-Setup-v2.49.3-test.exe
-    sha512: ttvrcu2gdYKKzgx75xJ7QxYOfLlzAmSweHhfvF4EZDHoKNcXmZ8qKjTeta63dSy9On2Tg+Tu7IZxtlaV6JlKyQ==
-    size: 445044104
-path: AnimalDetectorTest-Setup-v2.49.3-test.exe
-sha512: ttvrcu2gdYKKzgx75xJ7QxYOfLlzAmSweHhfvF4EZDHoKNcXmZ8qKjTeta63dSy9On2Tg+Tu7IZxtlaV6JlKyQ==
-releaseDate: '2026-12-04T13:03:55.680Z'
+  - url: https://github.com/hfbiz/animal-detector-download/releases/download/v2.51.1-test/AnimalDetectorTest-Setup-v2.51.1-test.exe
+    sha512: jACabZ2ilcuUmf8aKMhRQ0j86FjERECgRNKGWKDW47tg3ahrMXN+glVIfAV0OJWjXg///pHT/mSUXgL22travg==
+    size: 445046600
+path: AnimalDetectorTest-Setup-v2.51.1-test.exe
+sha512: jACabZ2ilcuUmf8aKMhRQ0j86FjERECgRNKGWKDW47tg3ahrMXN+glVIfAV0OJWjXg///pHT/mSUXgL22travg==
+releaseDate: '2026-12-11T17:34:41.329Z'
